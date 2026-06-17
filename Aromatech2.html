@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aromatech - AI-Powered Lifestyle Platform</title>
+    <meta name="description" content="Where personalization meets sustainability. Custom perfumes, sustainable fashion, second-hand tech, and AI business tools.">
+    <link rel="stylesheet" href="Aromatech2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-sparkles"></i>
+                <h1>Aromatech</h1>
+            </div>
+            <nav class="nav-menu">
+                <a href="#perfumes">Custom Perfumes</a>
+                <a href="#fashion">Sustainable Fashion</a>
+                <a href="#tech">Second-hand Tech</a>
+                <a href="#business">Business Tools</a>
+                <button class="btn btn-primary">Get Started</button>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge">AI-Powered Lifestyle Platform</div>
+                <h2 class="hero-title">
+                    Where <span class="text-emerald">Personalization</span> Meets<br>
+                    <span class="text-teal">Sustainability</span>
+                </h2>
+                <p class="hero-description">
+                    Discover custom perfumes based on your mood, shop ethical fashion, find quality second-hand tech, 
+                    and grow your business with AI-powered tools—all in one intelligent platform.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large">
+                        Start Your Journey <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-outline btn-large">
+                        Explore Business Tools
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Perfume Section -->
+    <section id="perfumes" class="perfume-section">
+        <div class="container">
+            <div class="section-header">
+                <i class="fas fa-heart section-icon"></i>
+                <h3 class="section-title">Custom Perfumes by Mood</h3>
+                <p class="section-description">
+                    Take our AI-powered quiz to discover your perfect scent based on your current mood and preferences.
+                </p>
+            </div>
+
+            <div class="quiz-container">
+                <div class="quiz-card">
+                    <div class="quiz-header">
+                        <h4>Mood-Based Perfume Quiz</h4>
+                        <p>Answer a few questions to get your personalized fragrance</p>
+                    </div>
+                    <div class="quiz-content">
+                        <div class="quiz-progress">
+                            <div class="progress-text">Question 1 of 3</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 33%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-question">
+                            <h5>How are you feeling today?</h5>
+                            <div class="quiz-options">
+                                <button class="quiz-option" onclick="nextQuestion()">Energetic & Bold</button>
+                                <button class="quiz-option" onclick="nextQuestion()">Calm & Peaceful</button>
+                                <button class="quiz-option" onclick="nextQuestion()">Romantic & Dreamy</button>
+                                <button class="quiz-option" onclick="nextQuestion()">Fresh & Clean</button>
+                            </div>
+                        </div>
+
+                        <div class="quiz-result" id="quizResult" style="display: none;">
+                            <div class="result-content">
+                                <i class="fas fa-sparkles result-icon"></i>
+                                <h4>Your Perfect Match</h4>
+                                <h3 class="perfume-name">Citrus Burst</h3>
+                                <p>Based on your mood and preferences, we've crafted the perfect fragrance blend for you.</p>
+                            </div>
+                            <div class="result-buttons">
+                                <button class="btn btn-primary">Order Your Custom Perfume</button>
+                                <button class="btn btn-outline" onclick="resetQuiz()">Take Quiz Again</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainable Fashion Section -->
+    <section id="fashion" class="fashion-section">
+        <div class="container">
+            <div class="section-header">
+                <i class="fas fa-leaf section-icon"></i>
+                <h3 class="section-title">Sustainable Fashion</h3>
+                <p class="section-description">
+                    Discover ethical fashion brands and eco-friendly clothing that aligns with your values.
+                </p>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=300&h=200&fit=crop" alt="Organic Cotton Collection">
+                    <div class="product-info">
+                        <h4>Organic Cotton Collection</h4>
+                        <p>100% organic, fair-trade certified clothing</p>
+                        <div class="product-meta">
+                            <span class="badge badge-eco">Eco-Certified</span>
+                            <span class="price">$45-120</span>
+                        </div>
+                        <button class="btn btn-primary btn-full">Shop Collection</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=200&fit=crop" alt="Recycled Accessories">
+                    <div class="product-info">
+                        <h4>Recycled Accessories</h4>
+                        <p>Stylish accessories made from recycled materials</p>
+                        <div class="product-meta">
+                            <span class="badge badge-blue">Recycled</span>
+                            <span class="price">$15-65</span>
+                        </div>
+                        <button class="btn btn-primary btn-full">Browse Accessories</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=300&h=200&fit=crop" alt="Vintage Shoes">
+                    <div class="product-info">
+                        <h4>Vintage & Upcycled</h4>
+                        <p>Unique vintage pieces and upcycled fashion</p>
+                        <div class="product-meta">
+                            <span class="badge badge-purple">Vintage</span>
+                            <span class="price">$25-150</span>
+                        </div>
+                        <button class="btn btn-primary btn-full">Discover Vintage</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Second-hand Tech Section -->
+    <section id="tech" class="tech-section">
+        <div class="container">
+            <div class="section-header">
+                <i class="fas fa-mobile-alt section-icon"></i>
+                <h3 class="section-title">Quality Second-hand Tech</h3>
+                <p class="section-description">
+                    Find certified refurbished electronics that are good for your wallet and the planet.
+                </p>
+            </div>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=200&h=150&fit=crop" alt="iPhone 13 Pro">
+                    <div class="tech-info">
+                        <h4>iPhone 13 Pro</h4>
+                        <div class="tech-meta">
+                            <span class="condition">Excellent</span>
+                            <span class="tech-price">$599</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <button class="btn btn-primary btn-full">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="tech-card">
+                    <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=200&h=150&fit=crop" alt="MacBook Air M2">
+                    <div class="tech-info">
+                        <h4>MacBook Air M2</h4>
+                        <div class="tech-meta">
+                            <span class="condition">Very Good</span>
+                            <span class="tech-price">$899</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <button class="btn btn-primary btn-full">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="tech-card">
+                    <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=200&h=150&fit=crop" alt="iPad Pro">
+                    <div class="tech-info">
+                        <h4>iPad Pro 11"</h4>
+                        <div class="tech-meta">
+                            <span class="condition">Good</span>
+                            <span class="tech-price">$449</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <button class="btn btn-primary btn-full">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="tech-card">
+                    <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=200&h=150&fit=crop" alt="AirPods Pro">
+                    <div class="tech-info">
+                        <h4>AirPods Pro</h4>
+                        <div class="tech-meta">
+                            <span class="condition">Excellent</span>
+                            <span class="tech-price">$149</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <button class="btn btn-primary btn-full">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curated Gifts Section -->
+    <section class="gifts-section">
+        <div class="container">
+            <div class="section-header">
+                <i class="fas fa-gift section-icon"></i>
+                <h3 class="section-title">Curated Gift Sets</h3>
+                <p class="section-description">
+                    Thoughtfully curated gift collections for every occasion and personality.
+                </p>
+            </div>
+
+            <div class="gifts-grid">
+                <div class="gift-card">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=300&h=200&fit=crop" alt="Eco Warrior Bundle">
+                    <div class="gift-info">
+                        <h4>Eco Warrior Bundle</h4>
+                        <p>Sustainable products for the environmentally conscious</p>
+                        <ul class="gift-items">
+                            <li><i class="fas fa-check-circle"></i> Bamboo accessories</li>
+                            <li><i class="fas fa-check-circle"></i> Organic skincare</li>
+                            <li><i class="fas fa-check-circle"></i> Reusable essentials</li>
+                        </ul>
+                        <div class="gift-footer">
+                            <span class="gift-price">$89</span>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gift-card">
+                    <img src="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=300&h=200&fit=crop" alt="Tech Enthusiast Kit">
+                    <div class="gift-info">
+                        <h4>Tech Enthusiast Kit</h4>
+                        <p>Perfect for the gadget lover in your life</p>
+                        <ul class="gift-items">
+                            <li><i class="fas fa-check-circle"></i> Wireless charger</li>
+                            <li><i class="fas fa-check-circle"></i> Smart accessories</li>
+                            <li><i class="fas fa-check-circle"></i> Cable organizer</li>
+                        </ul>
+                        <div class="gift-footer">
+                            <span class="gift-price">$129</span>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gift-card">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=200&fit=crop" alt="Wellness Self Care">
+                    <div class="gift-info">
+                        <h4>Wellness & Self-Care</h4>
+                        <p>Pamper someone special with luxury wellness items</p>
+                        <ul class="gift-items">
+                            <li><i class="fas fa-check-circle"></i> Custom perfume</li>
+                            <li><i class="fas fa-check-circle"></i> Aromatherapy set</li>
+                            <li><i class="fas fa-check-circle"></i> Organic tea blend</li>
+                        </ul>
+                        <div class="gift-footer">
+                            <span class="gift-price">$149</span>
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Tools Section -->
+    <section id="business" class="business-section">
+        <div class="container">
+            <div class="section-header">
+                <i class="fas fa-brain section-icon"></i>
+                <h3 class="section-title">AI-Powered Business Tools</h3>
+                <p class="section-description">
+                    Grow your business with intelligent inventory management, demand forecasting, and sales optimization.
+                </p>
+            </div>
+
+            <div class="business-content">
+                <div class="business-features">
+                    <div class="feature">
+                        <div class="feature-icon feature-icon-cyan">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Smart Inventory Management</h4>
+                            <p>AI-powered tracking that monitors stock levels, predicts shortages, and automates reordering.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon feature-icon-emerald">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Demand Forecasting</h4>
+                            <p>Predict future demand patterns using machine learning and historical sales data.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon feature-icon-purple">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Sales Optimization</h4>
+                            <p>Optimize pricing, promotions, and product placement to maximize revenue.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon feature-icon-orange">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Customer Insights</h4>
+                            <p>Understand customer behavior and preferences to improve targeting and retention.</p>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-large">
+                        Start Free Trial <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="dashboard-preview">
+                    <h4>AI Inventory Dashboard</h4>
+                    <div class="dashboard-cards">
+                        <div class="dashboard-card">
+                            <div class="card-header">
+                                <span>Stock Level</span>
+                                <span class="status status-optimal">Optimal</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%; background: #10b981;"></div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-card">
+                            <div class="card-header">
+                                <span>Demand Forecast</span>
+                                <span class="status status-up">+23% ↗</span>
+                            </div>
+                            <div class="metric">1,247 units</div>
+                            <div class="metric-label">Next 30 days</div>
+                        </div>
+
+                        <div class="dashboard-card">
+                            <div class="card-header">
+                                <span>Revenue Optimization</span>
+                                <span class="status status-purple">+15.3%</span>
+                            </div>
+                            <div class="metric">$12,450</div>
+                            <div class="metric-label">Projected increase</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <h3>Stay Connected</h3>
+            <p>Get the latest updates on sustainable products, AI insights, and exclusive offers.</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email" class="newsletter-input">
+                <button class="btn btn-white">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-sparkles"></i>
+                        <span>Aromatech</span>
+                    </div>
+                    <p>Where personalization meets sustainability. Building a smarter, more meaningful shopping experience.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">Custom Perfumes</a></li>
+                        <li><a href="#">Sustainable Fashion</a></li>
+                        <li><a href="#">Second-hand Tech</a></li>
+                        <li><a href="#">Gift Sets</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Business</h4>
+                    <ul>
+                        <li><a href="#">AI Inventory Manager</a></li>
+                        <li><a href="#">Demand Forecasting</a></li>
+                        <li><a href="#">Sales Analytics</a></li>
+                        <li><a href="#">API Access</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aromatech. All rights reserved. Built with sustainability in mind.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

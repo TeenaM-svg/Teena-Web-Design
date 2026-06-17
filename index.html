@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aromatech - AI-Powered Lifestyle Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landingPage" class="landing-container">
+        <div class="landing-content">
+            <div class="logo-section">
+                <h1 class="brand-logo">Aromatech</h1>
+                <p class="brand-tagline">AI-Powered Lifestyle Marketplace</p>
+            </div>
+            
+            <div class="user-selection">
+                <h2>Welcome to Aromatech</h2>
+                <p>Choose how you'd like to use our platform:</p>
+                
+                <div class="selection-cards">
+                    <div class="selection-card" onclick="selectUserType('buyer')">
+                        <div class="card-icon">🛍️</div>
+                        <h3>I want to Buy</h3>
+                        <p>Discover unique products from small businesses with AI assistance</p>
+                        <button class="selection-btn">Continue as Buyer</button>
+                    </div>
+                    
+                    <div class="selection-card" onclick="selectUserType('seller')">
+                        <div class="card-icon">🏪</div>
+                        <h3>I own a Business</h3>
+                        <p>Join our community and sell your products to targeted customers</p>
+                        <button class="selection-btn">Continue as Seller</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Registration Forms -->
+    <div id="registrationPage" class="registration-container" style="display: none;">
+        <div class="registration-content">
+            <button class="back-btn" onclick="goBack()">← Back</button>
+            
+            <!-- Buyer Registration -->
+            <div id="buyerRegistration" class="registration-form" style="display: none;">
+                <h2>Buyer Registration</h2>
+                <form id="buyerForm" onsubmit="registerBuyer(event)">
+                    <div class="form-group">
+                        <label for="buyerName">Full Name *</label>
+                        <input type="text" id="buyerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="buyerEmail">Email Address *</label>
+                        <input type="email" id="buyerEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="buyerPhone">Phone Number *</label>
+                        <input type="tel" id="buyerPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="buyerAddress">Full Address *</label>
+                        <textarea id="buyerAddress" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="buyerInterests">Interests (Optional)</label>
+                        <select id="buyerInterests" multiple>
+                            <option value="fashion">Sustainable Fashion</option>
+                            <option value="tech">Second-hand Tech</option>
+                            <option value="perfumes">Custom Perfumes</option>
+                            <option value="gifts">Personalized Gifts</option>
+                            <option value="business-tools">Smart Business Tools</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="register-btn">Register & Continue</button>
+                </form>
+            </div>
+
+            <!-- Seller Registration -->
+            <div id="sellerRegistration" class="registration-form" style="display: none;">
+                <h2>Business Registration</h2>
+                <form id="sellerForm" onsubmit="registerSeller(event)">
+                    <div class="form-group">
+                        <label for="businessName">Business Name *</label>
+                        <input type="text" id="businessName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ownerName">Owner Full Name *</label>
+                        <input type="text" id="ownerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="businessEmail">Business Email *</label>
+                        <input type="email" id="businessEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="businessPhone">Business Phone *</label>
+                        <input type="tel" id="businessPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="businessAddress">Business Address *</label>
+                        <textarea id="businessAddress" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="businessCategory">Business Category *</label>
+                        <select id="businessCategory" required>
+                            <option value="">Select Category</option>
+                            <option value="fashion">Sustainable Fashion</option>
+                            <option value="tech">Second-hand Tech</option>
+                            <option value="perfumes">Custom Perfumes</option>
+                            <option value="gifts">Personalized Gifts</option>
+                            <option value="business-tools">Smart Business Tools</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="businessDescription">Business Description *</label>
+                        <textarea id="businessDescription" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="businessLogo">Business Logo (Optional)</label>
+                        <input type="file" id="businessLogo" accept="image/*">
+                    </div>
+                    <button type="submit" class="register-btn">Register Business</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Buyer Interface -->
+    <div id="buyerInterface" style="display: none;">
+        <!-- This will load the existing Aromatech interface -->
+    </div>
+
+    <!-- Seller Interface -->
+    <div id="sellerInterface" style="display: none;">
+        <!-- This will be the new seller community interface -->
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

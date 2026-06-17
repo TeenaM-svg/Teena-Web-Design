@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aromatech - Buyer Dashboard</title>
+    <link rel="stylesheet" href="buyer-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>Aromatech</h2>
+                <span class="user-type">Buyer Dashboard</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home">Home</a>
+                <a href="#perfumes">Perfumes</a>
+                <a href="#fashion">Fashion</a>
+                <a href="#tech">Tech</a>
+                <a href="#gifts">Gifts</a>
+                <a href="#business-tools">Business Tools</a>
+            </div>
+            <div class="nav-actions">
+                <button class="chat-toggle" onclick="toggleTeenaAI()">💬 TeenaAI</button>
+                <button class="logout-btn" onclick="logout()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- TeenaAI Chatbot -->
+    <div id="teenaAI" class="chatbot-container">
+        <div class="chatbot-header">
+            <h3>🤖 TeenaAI - Your Shopping Assistant</h3>
+            <button class="close-chat" onclick="toggleTeenaAI()">×</button>
+        </div>
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="bot-message">
+                <div class="message-content">
+                    Hi! I'm TeenaAI, your personal shopping assistant. I can help you find products from our network of small businesses. What are you looking for today?
+                </div>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatInput" placeholder="Ask me about any product..." onkeypress="handleChatInput(event)">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Your Personalized Marketplace</h1>
+                <p>Discover unique products from small businesses, powered by AI</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" id="businessCount">0</span>
+                        <span class="stat-label">Partner Businesses</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="productCount">0</span>
+                        <span class="stat-label">Available Products</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Perfume Quiz Section -->
+        <section id="perfumes" class="perfume-section">
+            <div class="container">
+                <h2>Custom Perfume Finder</h2>
+                <div class="quiz-container">
+                    <div class="quiz-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 33%"></div>
+                        </div>
+                        <span class="progress-text">Question 1 of 3</span>
+                    </div>
+
+                    <div class="quiz-question">
+                        <h5>How are you feeling today?</h5>
+                        <div class="quiz-options">
+                            <button class="quiz-option" onclick="nextQuestion(event)">Energetic & Bold</button>
+                            <button class="quiz-option" onclick="nextQuestion(event)">Calm & Peaceful</button>
+                            <button class="quiz-option" onclick="nextQuestion(event)">Romantic & Dreamy</button>
+                            <button class="quiz-option" onclick="nextQuestion(event)">Fresh & Clean</button>
+                        </div>
+                    </div>
+
+                    <div id="quizResult" class="quiz-result" style="display: none;">
+                        <div class="result-content">
+                            <h4>Your Perfect Perfume:</h4>
+                            <h3 class="perfume-name"></h3>
+                            <p></p>
+                            <div class="business-matches" id="businessMatches">
+                                <!-- Business matches will be populated here -->
+                            </div>
+                            <button class="btn-secondary" onclick="resetQuiz()">Take Quiz Again</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Categories -->
+        <section class="categories">
+            <div class="container">
+                <h2>Shop by Category</h2>
+                <div class="category-grid">
+                    <div class="category-card" onclick="searchCategory('fashion')">
+                        <div class="category-icon">👗</div>
+                        <h3>Sustainable Fashion</h3>
+                        <p>Eco-friendly clothing from local designers</p>
+                    </div>
+                    <div class="category-card" onclick="searchCategory('tech')">
+                        <div class="category-icon">📱</div>
+                        <h3>Second-hand Tech</h3>
+                        <p>Quality refurbished electronics</p>
+                    </div>
+                    <div class="category-card" onclick="searchCategory('gifts')">
+                        <div class="category-icon">🎁</div>
+                        <h3>Personalized Gifts</h3>
+                        <p>Unique gifts for special occasions</p>
+                    </div>
+                    <div class="category-card" onclick="searchCategory('business-tools')">
+                        <div class="category-icon">💼</div>
+                        <h3>Business Tools</h3>
+                        <p>Smart solutions for your business</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="buyer-script.js"></script>
+</body>
+</html>

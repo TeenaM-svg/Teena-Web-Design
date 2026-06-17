@@ -1,0 +1,58 @@
+		#Teena1{background-image: url('Saved Pictures/teenaimage.jpeg'); 
+			font-size:30px; 
+			color:gold;
+			text-align: center;
+			background-position: center }
+
+			#Teena2{ 
+			font-size:30px; 
+			color:red;
+			background-image: url('Saved Pictures/teenaimage.jpeg');
+			background-position: center;
+			text-align:left;
+			 }
+
+			 #friends{background: brown;
+			 	font-size:30px;
+			 	color: green;
+			 	background-image: url('Saved Pictures/teenaimage.jpeg');}
+
+			 	#nav { font-size: 40px;
+			 	display: flex; column-gap: 20px;
+			 	justify-content:start;
+			 	border: 10px solid gold;
+			 	padding:10px; padding-all;
+			 	background-color:silver}
+
+			 	 	 #info{font-size: 30px;
+			 	 	display: flex; column-gap:20px;}
+
+			 	 	*{ text-decoration: none;}
+			 .forms{ padding: 23px; background-color:silver; text-align:start; border: 2px solid white;
+			 border-top-left-radius: 2rem }
+
+			 .myforms{display: flex;
+			 	flex-direction: column;
+			 	grid-row-gap:15px}
+			.mylegend{justify-content: center}
+			.mytable{width: 40%;}
+			.mytable2{width: 40%}
+
+			/*External style*/
+			.internalstyle{background: silver; 
+			color: lightyellow;
+			border: 5px solid gold; 
+			text-align: center;
+			padding: 120px; 
+			border-radius:50rem;
+			margin: 100px;}
+
+			.style{background: silver; 
+			color: lightyellow;
+			border: 5px solid gold; 
+			text-align: center;
+			padding: 120px; 
+			border-radius:50rem;
+			margin: 100px;}
+
+			.footer{margin-top: 10px; border:2px;height:200px; background-color: grey; display:flex; justify-content:center}

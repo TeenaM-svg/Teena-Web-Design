@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aromatech - Seller Community</title>
+    <link rel="stylesheet" href="seller-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="seller-navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>Aromatech</h2>
+                <span class="user-type">Seller Community</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#dashboard">Dashboard</a>
+                <a href="#inventory">My Inventory</a>
+                <a href="#community">Community</a>
+                <a href="#orders">Orders</a>
+                <a href="#analytics">Analytics</a>
+            </div>
+            <div class="nav-actions">
+                <button class="notification-btn">🔔 <span class="notification-count">3</span></button>
+                <button class="logout-btn" onclick="logout()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="seller-main">
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="dashboard">
+            <div class="dashboard-header">
+                <h1>Welcome back, <span id="businessNameDisplay"></span>!</h1>
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <h3 id="totalProducts">0</h3>
+                        <p>Total Products</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="totalOrders">0</h3>
+                        <p>Orders This Month</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="totalRevenue">$0</h3>
+                        <p>Revenue This Month</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inventory Management -->
+        <section id="inventory" class="inventory-section">
+            <div class="section-header">
+                <h2>Manage Your Inventory</h2>
+                <button class="btn-primary" onclick="showAddProductModal()">+ Add Product</button>
+            </div>
+            
+            <div class="inventory-grid" id="inventoryGrid">
+                <!-- Products will be populated here -->
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section id="community" class="community-section">
+            <div class="section-header">
+                <h2>Business Community</h2>
+                <div class="community-filters">
+                    <select id="categoryFilter" onchange="filterBusinesses()">
+                        <option value="">All Categories</option>
+                        <option value="fashion">Fashion</option>
+                        <option value="tech">Tech</option>
+                        <option value="perfumes">Perfumes</option>
+                        <option value="gifts">Gifts</option>
+                        <option value="business-tools">Business Tools</option>
+                    </select>
+                    <input type="text" id="searchBusinesses" placeholder="Search businesses..." onkeyup="searchBusinesses()">
+                </div>
+            </div>
+            
+            <div class="business-grid" id="businessGrid">
+                <!-- Businesses will be populated here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Add Product Modal -->
+    <div id="addProductModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add New Product</h3>
+                <button class="close-modal" onclick="closeAddProductModal()">×</button>
+            </div>
+            <form id="addProductForm" onsubmit="addProduct(event)">
+                <div class="form-group">
+                    <label for="productName">Product Name *</label>
+                    <input type="text" id="productName" required>
+                </div>
+                <div class="form-group">
+                    <label for="productCategory">Category *</label>
+                    <select id="productCategory" required>
+                        <option value="">Select Category</option>
+                        <option value="fashion">Fashion</option>
+                        <option value="tech">Tech</option>
+                        <option value="perfumes">Perfumes</option>
+                        <option value="gifts">Gifts</option>
+                        <option value="business-tools">Business Tools</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="productDescription">Description *</label>
+                    <textarea id="productDescription" rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="productPrice">Price ($) *</label>
+                    <input type="number" id="productPrice" step="0.01" required>
+                </div>
+                <div class="form-group">
+                    <label for="productStock">Stock Quantity *</label>
+                    <input type="number" id="productStock" required>
+                </div>
+                <div class="form-group">
+                    <label for="productTags">Tags (comma-separated)</label>
+                    <input type="text" id="productTags" placeholder="e.g., organic, handmade, vintage">
+                </div>
+                <div class="form-group">
+                    <label for="productImage">Product Image</label>
+                    <input type="file" id="productImage" accept="image/*">
+                </div>
+                <button type="submit" class="btn-primary">Add Product</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="seller-script.js"></script>
+</body>
+</html>

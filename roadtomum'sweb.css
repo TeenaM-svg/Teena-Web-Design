@@ -1,0 +1,32 @@
+.nav1{background:white; border: dotted white;height: auto;}
+.nav2{background:orange; border: dotted white; border-radius: 2rem; display: flex;column-gap: 20px; height: 30px; align-items: center;}
+.fieldset {display: flex; background-color:move; flex-direction: column;column-gap: 20px; border: solid #000000 2px; border-radius: 2rem;
+	align-items: center; justify-content: center;  width:15%}
+.legend {justify-content: center; color:deeppink;}
+.space {column-gap: 50px; }
+.formarea {padding: 23px; background-color:white; text-align:start; border: 2px solid white;
+			 border-top-left-radius: 2rem }/*display: flex; align-content: center; 
+			 justify-content: center; border: solid orange; width: 25%; position:absolute  130px}*/
+.gender {justify-content: content;}
+.myforms{display: flex; flex-direction: column; grid-row-gap: 20px; }
+*{text-decoration: none;}
+
+.nav1 {display:flex;
+		flex-direction:row;
+		grid-column-gap:1080px;
+		/*position:relative;
+		right:700px;*/
+		float:right;}
+nav .navright{display:flex;
+		flex-direction:column;
+		position:relative;
+		right:10px;
+		float:right;} 
+header{display: flex;flex-direction: row;grid-column-gap: 10px; float:left;position: fixed;left:115px;}
+.give{display:flex;
+		flex-direction:row;
+		column-gap:30px;
+		align-items: flex-end;
+		float: right;
+		position: relative;}
+.section1{display:flex; flex-direction:row; grid-column-gap:5px}
